@@ -1,6 +1,6 @@
 # dsh-mek-pidesk-sync
 
-DSH 插件包名为 `dsh-mek-pidesk-sync`；项目以独立仓库维护，保留既有插件 ID 和配置。
+支持 DSH `>=0.2.1-rc.2 <0.4.0-0`。DSH 插件包名为 `dsh-mek-pidesk-sync`；项目以独立仓库维护，保留既有插件 ID 和配置。
 
 DSH 会话任务看板推送：聚合本机 **DSH** 与 **Codex** 的任务进度，定时推送到
 [PiDesk](https://github.com/MakeEpoch/maker-pidesk) 桌面信息屏（右侧「智能体任务」模块）。
@@ -102,8 +102,8 @@ npm_config_cache=$(mktemp -d) npm pack --pack-destination artifacts
 
 # 装进 profile，替换旧条目；不要在 profile 的 package.json 里手写 link:
 mkdir -p "$DSH_HOME/profiles/web/.plugin-manager/packages"
-cp artifacts/dsh-mek-pidesk-sync-0.1.3.tgz "$DSH_HOME/profiles/web/.plugin-manager/packages/"
-dsh plugin --profile web add -w "file:$DSH_HOME/profiles/web/.plugin-manager/packages/dsh-mek-pidesk-sync-0.1.3.tgz" \
+cp artifacts/dsh-mek-pidesk-sync-0.1.4.tgz "$DSH_HOME/profiles/web/.plugin-manager/packages/"
+dsh plugin --profile web add -w "file:$DSH_HOME/profiles/web/.plugin-manager/packages/dsh-mek-pidesk-sync-0.1.4.tgz" \
   --ignore-scripts
 # 重启 DSH Web 进程后生效
 ```
