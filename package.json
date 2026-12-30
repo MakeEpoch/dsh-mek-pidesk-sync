@@ -1,6 +1,6 @@
 {
   "name": "dsh-mek-pidesk-sync",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "DSH 会话任务看板：聚合 DSH/Codex 任务进度，推送到 pidesk 信息屏",
   "type": "module",
   "main": "./host/index.js",
@@ -17,7 +17,7 @@
   ],
   "engines": {
     "node": ">=22.16",
-    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0 || >=0.4.0-rc.2 <0.5.0-0"
   },
   "dsh": {
     "bundle": {
